@@ -111,7 +111,7 @@ Each theme below links to the opportunity list in `02-opportunities.md`. The pri
 
 ## 9. Evidence
 
-Screenshots are in `submission/assets/`. The full observation log with every entry is `assets/observation-log.md`.
+Screenshots are in `submission/assets/`.
 
 | ID | Shows | File |
 |---|---|---|

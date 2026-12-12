@@ -22,7 +22,6 @@
 
 ## Evidence
 - Screenshots: `assets/` (`e01` to `e13`; see the table in section 9 of the report). One screenshot (the tool trace with failed reads, E4) is still to be added.
-- Running observation log with every entry, who made it, and how it was checked: `assets/observation-log.md`.
 
 ## Honesty and AI-assistance note
-I ran every Code0 task myself and recorded what appeared on my screen. I verified some of Code0's claims by hand (named in the reflection). For the rest, I used an AI assistant (Claude) to compare Code0's output with the repository; those items are labelled "AI-assisted check". I also used the assistant to help structure and draft the documents from my observation log. Not completed: Planned mode and plans/tasks (the free-model daily limit was reached), which the report states.
+I ran every Code0 task myself and recorded what appeared on my screen. I verified some of Code0's claims by hand (named in the reflection). For the rest, I used an AI assistant (Claude) to compare Code0's output with the repository; those items are labelled "AI-assisted check". I also used the assistant to help structure and draft the documents from my notes taken during the exploration. Not completed: Planned mode and plans/tasks (the free-model daily limit was reached), which the report states.

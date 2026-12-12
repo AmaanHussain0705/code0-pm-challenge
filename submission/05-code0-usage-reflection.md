@@ -88,7 +88,7 @@ I used four Code0 features across four examples. For each one I note what I was 
 While reading the backend files, VS Code showed warning badges (4 on two tabs, 8 in Problems). I guessed they came from Python packages not being installed in a fresh clone. I ran `uv sync` in `backend/`, selected the new environment, and the badges disappeared. This was my own test, not Code0's, and I did not blame Code0 for it.
 
 ## How I used AI assistance
-I used an AI assistant (Claude) in three ways: to compare Code0's claims against the repository with search commands (marked above), to help structure and draft the documents from my observation log, and to suggest checks to run. Every observation about what appeared in Code0's interface comes from my own screens and screenshots. The log of observations is in `assets/observation-log.md`.
+I used an AI assistant (Claude) in three ways: to compare Code0's claims against the repository with search commands (marked above), to help structure and draft the documents from my notes taken during the exploration, and to suggest checks to run. Every observation about what appeared in Code0's interface comes from my own screens and screenshots.
 
 ## What I did not do
 - **Planned mode, plans and tasks, the Git Tree and Session Usage** were not tested: the free-model request limit was nearly used up after the earlier examples.
