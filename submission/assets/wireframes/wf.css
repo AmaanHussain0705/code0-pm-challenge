@@ -1,0 +1,17 @@
+:root{--bg:#eef1f4;--panel:#f6f8fa;--line:#c5ccd4;--ink:#243038;--mute:#6a7783;--acc:#2f6f8f;--ok:#2d7a4f;--inf:#8a6d1f;--bad:#a63d3d}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",Arial,sans-serif;padding:20px}
+.frame{width:1060px;margin:0 auto;border:1px solid var(--line);background:var(--panel);border-radius:6px;overflow:hidden}
+.top{display:flex;gap:6px;padding:8px 12px;border-bottom:1px solid var(--line);background:#e3e8ed;color:var(--mute);font-size:12px;align-items:center}
+.tab{padding:3px 10px;border:1px solid var(--line);border-radius:4px;background:var(--panel)}.tab.on{border-color:var(--acc);color:var(--acc);font-weight:600}
+.cap{padding:8px 14px;color:var(--mute);font-size:12px;border-bottom:1px solid var(--line)}
+.body{display:flex;min-height:480px}.main{flex:1;padding:16px 18px}.side{width:330px;border-left:1px solid var(--line);padding:16px;background:#f0f3f6}
+.q{background:#dfe6ec;border:1px solid var(--line);border-radius:6px;padding:8px 12px;margin-bottom:12px;max-width:520px}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}th{background:#e8edf1;font-size:12px;color:var(--mute)}
+.tag{display:inline-block;border:1px solid;border-radius:10px;padding:0 8px;font-size:11px;font-weight:600;white-space:nowrap}
+.v{color:var(--ok);border-color:var(--ok)}.i{color:var(--inf);border-color:var(--inf)}.u{color:var(--bad);border-color:var(--bad)}
+.bar{margin-top:12px;border:1px solid var(--line);border-radius:6px;padding:8px 12px;display:flex;gap:14px;align-items:center;background:#fff3;flex-wrap:wrap}
+.btn{border:1px solid var(--acc);color:var(--acc);border-radius:4px;padding:3px 10px;font-size:12px;font-weight:600}.btn.solid{background:var(--acc);color:#f6f8fa}
+.mute{color:var(--mute);font-size:12px}.h{font-weight:700;margin:0 0 6px}.box{border:1px dashed var(--line);border-radius:4px;padding:8px;margin:8px 0;background:#f9fbfc}
+code{background:#e3e8ed;padding:0 4px;border-radius:3px}.note{position:relative;margin:6px 0 0;color:var(--acc);font-size:12px}
+.tog{display:inline-block;width:30px;height:16px;border:1px solid var(--acc);border-radius:9px;vertical-align:middle;position:relative}.tog:after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:var(--acc)}.tog.on:after{left:16px}
+s{color:var(--mute)}
